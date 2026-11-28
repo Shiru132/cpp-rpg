@@ -39,7 +39,7 @@ What I'm aiming for:
 - [x] Pierwsza wersja: klasy postaci, walka, potwory, proste przedmioty i ekwipunek, testy / First version: character classes, combat, monsters, simple items and inventory, tests
 - [x] Core (ID, staty, losowość)
 - [x] Items (definicje, egzemplarze, rejestr)
-- [ ] Inventory i ekwipunek (przedmioty stackowane i unikalne)
+- [x] Inventory i ekwipunek (przedmioty stackowane i unikalne)
 - [ ] Characters (staty liczone z założonych przedmiotów)
 - [ ] Combat (walka oddzielona od konsoli)
 - [ ] Repository (najpierw w pamięci, potem PostgreSQL)
