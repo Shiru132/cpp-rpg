@@ -20,4 +20,5 @@ public:
 
     bool addItem(std::unique_ptr<ItemInstance>&&item, const ItemRegistry &itemRegistry);
     std::unique_ptr<ItemInstance>takeItem(const InstanceId &instanceId);
+    bool deleteItem(const InstanceId& instanceId);
 };

@@ -155,3 +155,15 @@ std::unique_ptr<ItemInstance> Inventory::takeItem(const InstanceId& instanceId)
 
     return nullptr;
 }
+bool Inventory::deleteItem(const InstanceId& instanceId){
+
+    for (auto it = inventory.begin();it != inventory.end();it++){
+        if (!(*it))
+            continue;
+        if ((*it)->getInstanceId()==instanceId){
+            inventory.erase(it);
+            return true;
+        }
+    }
+    return false;
+};
