@@ -1,4 +1,3 @@
-import json
 from validate_json import *
 from manage_json import *
 
@@ -51,6 +50,7 @@ def user_pick(name):
             validate_data(name)
             menu2(name)
         elif choice == "3":
+            add_data(name)
             menu2(name)
         elif choice == "4":
             menu2(name)

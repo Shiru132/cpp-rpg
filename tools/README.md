@@ -14,10 +14,10 @@ The validator “analyzes” a selected data file and checks its content against
 
 ### Polski
 
-Aby uruchomić walidator, w terminalu: 'cd cpp-rpg' a następnie 'python tools/validate_data.py'
+Aby uruchomić walidator, w terminalu: 'cd cpp-rpg' a następnie 'python tools/menu_json.py'
 
 ### English
 
-To run the validator, in the terminal: 'cd cpp-rpg' followed by 'python tools/validate_data.py'
+To run the validator, in the terminal: 'cd cpp-rpg' followed by 'python tools/menu_json.py'
 
 
