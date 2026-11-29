@@ -1,5 +1,5 @@
 {
-"items": [
+  "items": [
     {
       "id": 1001,
       "name": "Iron Sword",
@@ -43,7 +43,7 @@
       "type": "Shield",
       "damage": 0,
       "defense": 700,
-      "hp": 0,                  
+      "hp": 0,
       "stackable": false,
       "value": 60,
       "maxStack": 1
