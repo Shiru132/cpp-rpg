@@ -1,4 +1,4 @@
-#include "characters/CharacterDefinition.h"
+#include "classes/ClassDefinition.h"
 #include <stdexcept>
 // funkcja w anonimowym namespace (widac ją tylko w tym .cpp)
 namespace
@@ -8,11 +8,11 @@ namespace
         return stats.maxHp < 0 || stats.maxMana < 0 || stats.maxDamage < 0 || stats.maxDefense < 0;
     }
 }
-CharacterDefinition::CharacterDefinition(ClassId classId, const std::string &name, const std::string &description, Stats baseStats, Stats statGrowth) : classId(classId), name(name), description(description), baseStats(baseStats), statGrowth(statGrowth)
+ClassDefinition::ClassDefinition(ClassId classId, const std::string &name, const std::string &description, Stats baseStats, Stats statGrowth) : classId(classId), name(name), description(description), baseStats(baseStats), statGrowth(statGrowth)
 {
     if (name != "Mage" && name != "Archer" && name != "Warrior")
     {
-        throw std::invalid_argument("Nie wybrano odpowiedniej klasy postaci!(Mage/Archer/Warrior)");
+        throw std::invalid_argument("Nie wybrano odpowiedniej klasy postaci!(Mage/Archer/Warrior) Ty wybrales: "+name);
     }
     if (description == "")
     {
@@ -25,7 +25,7 @@ CharacterDefinition::CharacterDefinition(ClassId classId, const std::string &nam
     if (hasNegativeValue(statGrowth))
         throw std::invalid_argument("statGrowth nie moze miec wartosci ujemnych");
 }
-Stats CharacterDefinition::getStatsForLevel(int level) const
+Stats ClassDefinition::getStatsForLevel(int level) const
 {
     if (level <= 0)
     {

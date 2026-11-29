@@ -43,9 +43,9 @@ add_library(NiroCore
     src/items/ItemRegistry.cpp
     src/inventory/Inventory.cpp
     src/inventory/Equipment.cpp
-    src/characters/CharacterDefinition.cpp
-    src/characters/CharacterLoader.cpp
-    src/characters/ClassRegistry.cpp
+    src/classes/ClassDefinition.cpp
+    src/classes/ClassLoader.cpp
+    src/classes/ClassRegistry.cpp
 )
 
 target_include_directories(NiroCore PUBLIC include)

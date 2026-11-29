@@ -49,6 +49,9 @@
 #include "items/ItemRegistry.h"
 #include <string>
 #include "inventory/Inventory.h"
+#include "classes/ClassDefinition.h"
+#include "classes/ClassLoader.h"
+#include "classes/ClassRegistry.h"
 
 #include <iostream>
 
@@ -79,11 +82,21 @@ int main()
     auto itemInstance = std::make_unique<ItemInstance>(instanceId,itemid2,2,20,1);
     inventory.addItem(std::move(itemInstance), itemRegistry);
 
-    
-    
+    std::string pathClasses = "data/Classes.json";
+    ClassLoader classLoader;
+    auto classes = classLoader.loadFromFile(pathClasses);
+    ClassRegistry classRegistry(classes);
+    ClassId classid(1);
+    ClassId classid2(2);
+    ClassId classid3(3);
    
 
- 
+    const auto& warriorClass = classRegistry.getClassDefinition(classid);
+    std::cout<<"basehp: "<< warriorClass.getBaseStats().maxHp<<std::endl;
+    std::cout<<"classId: "<< warriorClass.getClassId().getClassId() <<std::endl;
+    std::cout<<"descript: "<< warriorClass.getDescription() <<std::endl;
+    std::cout<<"name: "<< warriorClass.getName() <<std::endl;
+    std::cout<<"statgrowth: "<< warriorClass.getStatGrowth().maxHp <<std::endl;
     
     return 0;
 }

@@ -3,7 +3,7 @@
 #include "core/Stats.h"
 #include <string>
 
-class CharacterDefinition
+class ClassDefinition
 {
 private:
     ClassId classId;
@@ -13,7 +13,7 @@ private:
     Stats statGrowth;
 
 public:
-    CharacterDefinition(ClassId classId, const std::string &name, const std::string &description, Stats baseStats, Stats statGrowth);
+    ClassDefinition(ClassId classId, const std::string &name, const std::string &description, Stats baseStats, Stats statGrowth);
     ClassId getClassId() const { return classId; }
     const std::string &getName() const { return name; }
     const std::string &getDescription() const { return description; }
