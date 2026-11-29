@@ -14,6 +14,9 @@ ClassDefinition::ClassDefinition(ClassId classId, const std::string &name, const
     {
         throw std::invalid_argument("Nie wybrano odpowiedniej klasy postaci!(Mage/Archer/Warrior) Ty wybrales: "+name);
     }
+    if (classId.getClassId()>3){
+        throw std::invalid_argument("Podane id Klasy nie istnieje w Classes.json");
+    }
     if (description == "")
     {
         throw std::invalid_argument("Nie podano opisu klasy postaci");

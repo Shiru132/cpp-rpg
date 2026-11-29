@@ -70,6 +70,9 @@ add_executable(NiroTests
     tests/items/ItemDefinitionTest.cpp
     tests/items/ItemInstanceTest.cpp
     tests/inventory/InventoryTest.cpp
+    tests/classes/ClassDefinitionTest.cpp
+    tests/classes/ClassLoaderTest.cpp
+    tests/classes/ClassRegistryTest.cpp
 )
 
 target_link_libraries(NiroTests

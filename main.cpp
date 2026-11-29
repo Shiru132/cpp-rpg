@@ -67,19 +67,18 @@ int main()
     ItemId itemid4(9999);
     IdGenerator &generator = IdGenerator::getInstance();
     InstanceId instanceId(generator.generateInstanceId());
-    ItemInstance itemInstanceConstructor() ;
+    ItemInstance itemInstanceConstructor();
     Inventory inventory;
 
-    const auto& it = itemRegistry.getItemDefiniton(itemid);
-    const auto& it2=itemRegistry.getItemDefiniton(itemid2);
-    const auto& it3 =itemRegistry.getItemDefiniton(itemid3);
-    
-    std::cout<< it.getName()<<std::endl;
-    std::cout<< it2.getName()<<std::endl;
-    std::cout<< it3.getName()<<std::endl;
-  
+    const auto &it = itemRegistry.getItemDefiniton(itemid);
+    const auto &it2 = itemRegistry.getItemDefiniton(itemid2);
+    const auto &it3 = itemRegistry.getItemDefiniton(itemid3);
 
-    auto itemInstance = std::make_unique<ItemInstance>(instanceId,itemid2,2,20,1);
+    std::cout << it.getName() << std::endl;
+    std::cout << it2.getName() << std::endl;
+    std::cout << it3.getName() << std::endl;
+
+    auto itemInstance = std::make_unique<ItemInstance>(instanceId, itemid2, 2, 20, 1);
     inventory.addItem(std::move(itemInstance), itemRegistry);
 
     std::string pathClasses = "data/Classes.json";
@@ -89,14 +88,16 @@ int main()
     ClassId classid(1);
     ClassId classid2(2);
     ClassId classid3(3);
-   
+ 
 
-    const auto& warriorClass = classRegistry.getClassDefinition(classid);
-    std::cout<<"basehp: "<< warriorClass.getBaseStats().maxHp<<std::endl;
-    std::cout<<"classId: "<< warriorClass.getClassId().getClassId() <<std::endl;
-    std::cout<<"descript: "<< warriorClass.getDescription() <<std::endl;
-    std::cout<<"name: "<< warriorClass.getName() <<std::endl;
-    std::cout<<"statgrowth: "<< warriorClass.getStatGrowth().maxHp <<std::endl;
-    
+    const auto &warriorClass = classRegistry.getClassDefinition(classid);
+    Stats statsLevel10 = warriorClass.getStatsForLevel(10);
+    std::cout << "basehp: " << warriorClass.getBaseStats().maxHp << std::endl;
+    std::cout << "classId: " << warriorClass.getClassId().getClassId() << std::endl;
+    std::cout << "descript: " << warriorClass.getDescription() << std::endl;
+    std::cout << "name: " << warriorClass.getName() << std::endl;
+    std::cout << "statgrowth: " << warriorClass.getStatGrowth().maxHp << std::endl;
+    std::cout << "Staty na wyzszym lvlu: "<< statsLevel10.maxHp<<std::endl;
+
     return 0;
 }

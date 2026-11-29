@@ -19,3 +19,11 @@ constexpr Stats operator*(const Stats &stats, int levels)
             stats.maxDamage * levels,
             stats.maxDefense * levels};
 }
+constexpr bool operator==(const Stats &a, const Stats &b)
+{
+    return {
+        a.maxHp == b.maxHp&&
+        a.maxMana == b.maxMana&&
+        a.maxDamage == b.maxDamage&&
+        a.maxDefense == b.maxDefense};
+}
