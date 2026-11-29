@@ -50,40 +50,6 @@
         "damage": 5,
         "defense": 2
       }
-    },
-    {
-      "id": 4,
-      "name": "Default name",
-      "description": "Default description",
-      "baseStats": {
-        "hp": 1,
-        "mana": 1,
-        "damage": 1,
-        "defense": 1
-      },
-      "statGrowth": {
-        "hp": 1,
-        "mana": 1,
-        "damage": 1,
-        "defense": 1
-      }
-    },
-    {
-      "id": 5,
-      "name": "12",
-      "description": "Default description",
-      "baseStats": {
-        "hp": 1,
-        "mana": 1,
-        "damage": 1,
-        "defense": 1
-      },
-      "statGrowth": {
-        "hp": 1,
-        "mana": 1,
-        "damage": 1,
-        "defense": 1
-      }
     }
   ]
 }
