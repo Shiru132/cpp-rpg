@@ -30,11 +30,11 @@ public:
 };
 struct ItemIdHash
 {
-    std::size_t operator()(const ItemId& itemId) const
+    std::size_t operator()(const ItemId &itemId) const
     {
-      std::hash<int> hasher;
-      std::size_t hashResult = hasher(itemId.getItemId());
-      return hashResult;
+        std::hash<int> hasher;
+        std::size_t hashResult = hasher(itemId.getItemId());
+        return hashResult;
     }
 };
 // id nadaję w trakcie działania programu
@@ -89,6 +89,41 @@ public:
     bool operator!=(const CharacterId &other) const
     {
         return characterId != other.characterId;
+    }
+};
+class ClassId
+{
+private:
+    int classId = 0;
+
+public:
+    explicit ClassId(int classId) : classId(classId)
+    {
+        if (classId < 1)
+        {
+            throw std::invalid_argument("Niepoprawne ClassId!\n");
+        }
+    };
+    int getClassId() const
+    {
+        return classId;
+    }
+    bool operator==(const ClassId &other) const
+    {
+        return classId == other.classId;
+    }
+    bool operator!=(const ClassId &other) const
+    {
+        return classId != other.classId;
+    }
+};
+struct ClassIdHash
+{
+    std::size_t operator()(const ClassId &classId) const
+    {
+        std::hash<int> hasher;
+        std::size_t hashResult = hasher(classId.getClassId());
+        return hashResult;
     }
 };
 // id nadaję w jsonie
