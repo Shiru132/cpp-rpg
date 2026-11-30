@@ -59,6 +59,18 @@
       "stackable": true,
       "value": 25,
       "maxStack": 20
+    },
+    {
+      "id": 1006,
+      "name": "Black Steel Armour",
+      "description": "Zajebista stalka",
+      "type": "Armor",
+      "damage": 20,
+      "defense": 100,
+      "hp": 500,
+      "stackable": false,
+      "value": 10000,
+      "maxStack": 1
     }
   ]
 }
